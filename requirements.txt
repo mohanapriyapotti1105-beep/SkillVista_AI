@@ -1,0 +1,13 @@
+streamlit
+google-generativeai
+SpeechRecognition
+pyttsx3
+pyaudio
+pdfplumber
+python-dotenv
+plotly
+pandas
+numpy
+reportlab
+Pillow
+bcrypt
